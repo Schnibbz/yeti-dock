@@ -1,5 +1,10 @@
 # Changelog
 
+## v1.1 (2026-12-05)
+- Centre pad **6.75 mm** is now the standard: it lines the bracket's pin holes up with the upright's. The 7.75 mm pad stays as a tighter option (on some uprights the pin won't go through with it); the 7.10 mm pad is dropped.
+- Side pads **7.225 mm** (were 6.60): the rev-2 bracket needed thicker side pads.
+- Centre-pad screws are now #10-24 × 5/16" (3/8" would poke through the base); side pads keep 3/8".
+
 ## v1.0 (2026-10-27)
 - Split into the **base bracket** and the **45° adapter** add-on, each with its own folder.
 - Base bracket **rev 2**: the side-pad screw pair moved to 1" apart, 22.5 mm up the side, so the pad counterbores clear the pad edge.
