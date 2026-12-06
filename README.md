@@ -29,7 +29,7 @@ through the bracket and the upright's hole, and the dock bolts to its face.
 | [`bracket/yeti-dock-bracket-rev2-0.250-A36.dxf`](bracket) | **Order this.** Flat pattern for a laser + bend shop |
 | [`bracket/yeti-dock-bracket-rev2.step`](bracket) | 3D reference |
 | [`pads/yeti-dock-pad-set-X1C-PETG.gcode.3mf`](pads) | **The PETG pads, ready to print** on a Bambu X1/P1 (solid, 100 % infill) |
-| [`pads/yeti-dock-pad-set.stl`](pads) | Same pads for any slicer: centre pad 6.75 mm + 2 side pads 7.225 mm (also single pads, and a tighter 7.75 mm centre pad). **Print solid.** |
+| [`pads/yeti-dock-pad-set.stl`](pads) | Same pads for any slicer: the **Standard** centre pad (6.75 mm, engraved STD) + 2 side pads (7.225 mm). Also single pads, and the **Snug** centre pad (7.75 mm, engraved SNUG). **Print solid.** |
 
 | Qty | Hardware |
 |---|---|

@@ -78,8 +78,10 @@ PETG, **counterbore side up**, 0.2 mm layers, **100 % infill (solid)**, 5 walls,
 
 - **Bambu X1 / X1C / P1S: print `pads/yeti-dock-pad-set-X1C-PETG.gcode.3mf` straight away** (sliced solid on stock presets, textured PEI).
 - Any other printer: `pads/yeti-dock-pad-set.stl` with the settings above.
-- Either way: one centre pad (6.75 mm) + two side pads (7.225 mm), about 2 h 10 m and 78 g.
-- The centre pad sets the preload. The 6.75 mm pad lines the bracket's pin holes up with the upright's. `yeti-dock-web-pad-7.75.stl` clamps tighter, but on some uprights the pin won't go through with it.
+- Either way: one centre pad + two side pads (7.225 mm), about 2 h 10 m and 78 g.
+- The centre pad sets the preload and comes in two sizes, each engraved on its back (steel side):
+  - **Standard** (`yeti-dock-centre-pad-standard-6.75.stl`, 6.75 mm, engraved **STD**): lines the bracket's pin holes up with the upright's. Start here.
+  - **Snug** (`yeti-dock-centre-pad-snug-7.75.stl`, 7.75 mm, engraved **SNUG**): pushes the dock forward a hair for less play. The holes don't line up perfectly, and on some uprights the pin won't go through.
 
 ## 5. Hardware
 
@@ -87,7 +89,7 @@ PETG, **counterbore side up**, 0.2 mm layers, **100 % infill (solid)**, 5 walls,
 
 | Qty | Part |
 |---|---|
-| 4 | #10-24 × 5/16" button-head socket cap screws, centre pad (3/8" with the 7.75 mm pad) |
+| 4 | #10-24 × 5/16" button-head socket cap screws, centre pad (3/8" with the Snug pad) |
 | 4 | #10-24 × 3/8" button-head socket cap screws, side pads (2 each) |
 | 4–8 | M4 screws for the dock, per Beyond Power's DIY Dock instructions |
 | 1 | 1" pin (Oak Club Magpin, Ø25.0 mm) |
@@ -98,7 +100,7 @@ PETG, **counterbore side up**, 0.2 mm layers, **100 % infill (solid)**, 5 walls,
 |---|---|
 | 8 | M4 socket cap screws, adapter to bracket |
 
-These are the longest #10-24s that won't poke through the far side of the steel with these pads (a 3/8" in the 6.75 mm centre pad sticks out about 0.4 mm, where the 45° adapter bolts on). Check yours finish flush or short
+These are the longest #10-24s that won't poke through the far side of the steel with these pads (a 3/8" in the Standard centre pad sticks out about 0.4 mm, where the 45° adapter bolts on). Check yours finish flush or short
 before the dock goes on.
 
 ## 6. Put it together

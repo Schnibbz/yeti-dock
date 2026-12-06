@@ -1,5 +1,8 @@
 # Changelog
 
+## v1.2 (2026-12-06)
+- Centre pads renamed **Standard** (6.75 mm) and **Snug** (7.75 mm), each engraved on its back (STD / SNUG) so you can tell them apart once fitted. The pad set and the ready-to-print file use the engraved Standard pad.
+
 ## v1.1 (2026-12-05)
 - Centre pad **6.75 mm** is now the standard: it lines the bracket's pin holes up with the upright's. The 7.75 mm pad stays as a tighter option (on some uprights the pin won't go through with it); the 7.10 mm pad is dropped.
 - Side pads **7.225 mm** (were 6.60): the rev-2 bracket needed thicker side pads.
